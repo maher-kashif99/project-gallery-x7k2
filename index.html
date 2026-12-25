@@ -47,6 +47,8 @@ section{padding:84px 0}
 .project{background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 10px 30px rgba(35,24,15,.05)}
 .video{position:relative;padding-top:56.25%;background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video.portrait{padding-top:0;aspect-ratio:716/872}
+.video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .project-body{padding:24px 26px 28px}
 .project-body .num{color:var(--orange);font-weight:900;letter-spacing:.15em;font-size:.8rem}
 .project-body h3{font-size:1.45rem;margin:8px 0}
@@ -103,7 +105,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-w
         <p>Videos are streamed through Vimeo embeds, which keeps the page fast on mobile and desktop.</p>
       </div>
       <div class="stats">
-        <div class="stat"><strong>1</strong><span>Project live</span></div>
+        <div class="stat"><strong>2</strong><span>Projects live</span></div>
         <div class="stat"><strong>HD</strong><span>Video quality</span></div>
         <div class="stat"><strong>24/7</strong><span>Link access</span></div>
       </div>
@@ -128,6 +130,19 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-w
         </div>
       </article>
       <!-- /PROJECT CARD -->
+      <article class="project">
+        <div class="video portrait">
+          <video controls controlsList="nodownload" disablePictureInPicture oncontextmenu="return false" preload="metadata" poster="videos/project-02-poster.jpg" playsinline>
+            <source src="videos/project-02.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="project-body">
+          <div class="num">PROJECT 02</div>
+          <h3>AI Cinematic Scene — Lion &amp; Wolf</h3>
+          <p>A cinematic AI-generated scene hosted directly on this website. Press play to watch.</p>
+          <div class="chips"><span class="chip fill">Video</span><span class="chip">AI Film</span></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
